@@ -1,3 +1,5 @@
+#profile-title: SPB
+#announce: ⚡ Сначала выбирайте WS или Hysteria2 • 📱 «Яндекс» — для мобильного, ТОЛЬКО если остальные не работают • ⏱ Нет связи: нажмите спидометр (зелёные цифры = рабочий)
 vless://be430942-dd1a-415d-bd54-f374bd04491f@panel.cska1949.online:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=panel.cska1949.online&path=%2F41696%2FL8jCl1i5X1&security=tls&type=ws#%F0%9F%87%A7%F0%9F%87%AC%20ws-SPB
 vless://be430942-dd1a-415d-bd54-f374bd04491f@panel.cska1949.online:443?encryption=none&fp=firefox&pbk=IYa0lSvKoT7qRReMt-kdq_E3go9Dl9SEcUkGbg5zXXo&security=reality&sid=10b1a2db2e593883&sni=cdn1.cska1949.online&spx=%2Fbc06548b1b35b06&support-x25519mlkem768=true&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20reality-SPB
 vless://be430942-dd1a-415d-bd54-f374bd04491f@panel.cska1949.online:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22stream-up%22%7D&fp=firefox&host=&mode=stream-up&path=%2FXd2G05gYh5dn63gO&security=tls&type=xhttp#%F0%9F%87%A7%F0%9F%87%AC%20xhttp-SPB
