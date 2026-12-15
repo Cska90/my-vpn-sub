@@ -1,0 +1,1 @@
+vless://8a6a39c5-f297-4ceb-8a28-79aadf953e64@panel.cska1949.online:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=panel.cska1949.online&path=%2F41696%2FL8jCl1i5X1&security=tls&type=ws#%F0%9F%87%A7%F0%9F%87%AC%20ws-ST
