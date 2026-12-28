@@ -1,5 +1,5 @@
 #profile-title: SM
-#announce: ⚡ Сначала выбирайте WS или Hysteria2 • 📱 «Яндекс» — для мобильного, ТОЛЬКО если остальные не работают • ⏱ Нет связи: нажмите спидометр (зелёные цифры = рабочий)
+#announce: ⚡ Сначала выбирайте WS или Hysteria2 • 📱 «Яндекс» — для мобильного, ТОЛЬКО если остальные не работают • 🔄 После Wi-Fi ↔ 4G пропала сеть? Перезапустите VPN
 vless://a2b9cbc9-7120-4d0a-b345-8a2a5be040c7@panel.cska1949.online:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=zHWtTw4Ooz8r8UfRZgbD34_r65XR7WC1jycq2EoE0jQ&security=reality&sid=a488ff22f261c2c3&sni=static.cska1949.online&spx=%2Fe5da5207d3b0cc5&support-x25519mlkem768=true&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20reality-SM
 vless://a2b9cbc9-7120-4d0a-b345-8a2a5be040c7@panel.cska1949.online:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=panel.cska1949.online&path=%2F37403%2FOW4rc8XJRE&security=tls&type=ws#%F0%9F%87%A7%F0%9F%87%AC%20ws-SM
 vless://a2b9cbc9-7120-4d0a-b345-8a2a5be040c7@panel.cska1949.online:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22stream-up%22%7D&fp=firefox&host=&mode=stream-up&path=%2FN3rz9eOcQP6mSQYc&security=tls&type=xhttp#%F0%9F%87%A7%F0%9F%87%AC%20xhttp-SM
